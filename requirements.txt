@@ -1,0 +1,18 @@
+pandas==2.2.2
+numpy==1.26.4
+
+#моделирование
+scikit-learn==1.4.2
+catboost==1.2.7
+statsmodels==0.14.2       # для SARIMA
+tensorflow==2.16.1        # для LSTM/GRU
+
+#визуализация
+matplotlib==3.8.4
+seaborn==0.13.2
+
+#дашборд
+streamlit==1.32.2
+
+#утилиты
+joblib==1.4.2

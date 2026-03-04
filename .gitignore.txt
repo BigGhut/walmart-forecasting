@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pkl
+.env
+.ipynb_checkpoints/
+.dt_features.csv
+macro.csv
+catboost_info/
